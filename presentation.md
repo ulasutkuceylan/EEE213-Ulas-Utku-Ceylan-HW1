@@ -49,3 +49,21 @@ $$
 AI assistance and verification are disclosed on the [code page](code.html).
 
 > **Before presenting:** Rehearse the timing, check the PPTX/PDF links, and regenerate the test MAE from the code yourself.
+
+
+---
+
+## Week 10 — RBF-SVR and Hyperparameterization
+
+**Student:** Ulaş Utku Ceylan
+**Student Number:** 250403009
+
+My updated Week 10 presentation focuses on Support Vector Regression (SVR), hyperparameter optimization using RandomizedSearchCV, five-fold cross-validation, and comparisons with other regression methods.
+
+**[View Week 10 Presentation — 13 Slides](week10.html)**
+
+**[Download Week 10 PowerPoint](week10/slides/EEE213_Week10_RBF_SVR_13slides_Hyperparameterization_Ulas_Utku_Ceylan.pptx)**
+
+**[View Week 10 Presentation PDF](week10/slides/EEE213_Week10_RBF_SVR_13slides_Hyperparameterization_Ulas_Utku_Ceylan.pdf)**
+
+The original k-NN presentation, code, and related links above are preserved.
