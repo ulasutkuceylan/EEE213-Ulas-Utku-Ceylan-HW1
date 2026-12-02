@@ -1,0 +1,23 @@
+Starting SVR RandomizedSearchCV: 15 candidates x 5 folds = 75 CV fits
+
+VERIFIED RESULTS - SETS LABELLED
+dataset_rows: 9568
+train_rows: 7654
+test_rows: 1914
+missing_cells: 0
+exact_duplicates: 41
+distinct_test_rows_matching_training: 16
+best_params: {'svr__C': 32.82731213942875, 'svr__epsilon': 1.1172551245909428, 'svr__gamma': 1.3873297610787354}
+train_mae_mw: 2.4372177728429927
+cv_mean_mae_mw: 2.74345876193567
+cv_sd_population_mw: 0.056506881334794465
+test_mae_mw: 2.744537431371447
+test_rmse_mw: 3.900322451307621
+support_vectors: 5352
+knn_best_k: 3
+test MAE - Mean baseline: 14.723152 MW
+test MAE - Four-feature linear: 3.659393 MW
+test MAE - k-NN (tuned): 2.743109 MW
+test MAE - RBF-SVR (tuned): 2.744537 MW
+test MAE - HistGradientBoosting (tuned): 2.367075 MW
+Wrote /mnt/data/EEE213_Week10_SVR_Submission/svr_results.json, search CSV, and figures.

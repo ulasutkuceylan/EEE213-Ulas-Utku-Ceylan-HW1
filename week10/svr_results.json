@@ -1,0 +1,55 @@
+{
+  "method": "RBF Support Vector Regression (SVR)",
+  "dataset_rows": 9568,
+  "columns": [
+    "AT",
+    "V",
+    "AP",
+    "RH",
+    "PE"
+  ],
+  "train_rows": 7654,
+  "test_rows": 1914,
+  "missing_cells": 0,
+  "exact_duplicates": 41,
+  "distinct_test_rows_matching_training": 16,
+  "preprocessing": "StandardScaler inside cross-validation pipeline",
+  "search": "RandomizedSearchCV; 15 samples; loguniform C 1..300, gamma .003..2, epsilon .1..5",
+  "cv": "KFold(n_splits=5, shuffle=True, random_state=0)",
+  "scoring": "neg_mean_absolute_error (minimize positive MAE)",
+  "random_seed": 0,
+  "cv_fits": 75,
+  "best_params": {
+    "svr__C": 32.82731213942875,
+    "svr__epsilon": 1.1172551245909428,
+    "svr__gamma": 1.3873297610787354
+  },
+  "train_mae_mw": 2.4372177728429927,
+  "cv_mean_mae_mw": 2.74345876193567,
+  "cv_sd_population_mw": 0.056506881334794465,
+  "test_mae_mw": 2.744537431371447,
+  "test_rmse_mw": 3.900322451307621,
+  "support_vectors": 5352,
+  "comparison_test_mae_mw": {
+    "Mean baseline": 14.72315212075887,
+    "Four-feature linear": 3.6593933164692136,
+    "k-NN (tuned)": 2.743108672936259,
+    "RBF-SVR (tuned)": 2.744537431371447,
+    "HistGradientBoosting (tuned)": 2.3670752433039057
+  },
+  "knn_best_k": 3,
+  "knn_cv_mean_mae_mw": 2.76305033547783,
+  "boosting_best_params": {
+    "learning_rate": 0.1,
+    "max_leaf_nodes": 31
+  },
+  "boosting_cv_mean_mae_mw": 2.471739690030528,
+  "software": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "data_licence": "UCI CCPP CC BY 4.0; converted XLSX to CSV; credit T\u00fcfekci and Kaya"
+}
